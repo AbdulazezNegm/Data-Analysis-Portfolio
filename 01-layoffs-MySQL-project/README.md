@@ -28,11 +28,10 @@ This project is an end-to-end data analysis of the global tech layoffs dataset. 
 * **Advanced Metrics:** Calculated cumulative rolling totals of layoffs month-over-month using `SUM() OVER()`, and ranked the top 5 most dominant companies in layoffs strictly partitioned by year using `DENSE_RANK()`.
 
 ## 📊 Key Insights
-*(Note: Replace these placeholders with the actual insights generated from your SQL queries)*
-* **Peak Layoff Period:** The data reveals that **[Month, Year]** saw the most significant spike in global layoffs, totaling **[Number]** employees.
-* **Hardest Hit Industry:** The **[Industry Name]** sector suffered the most severe impact, accounting for **[Number]** total layoffs globally.
-* **Major Startup Collapses:** Several companies that raised over **$[Number]** million in funding ultimately laid off 100% of their workforce, highlighting that heavy capital did not guarantee immunity from the downturn.
-* **Geographical Impact:** The **[Country Name]** experienced the highest volume of job losses, affecting **[Number]** individual companies.
+* **Peak Layoff Period:** The data reveals that **[2023-01]** saw the most significant spike in global layoffs, totaling **[89,709]** employees.
+* **Hardest Hit Industry:** The **[Retail]** sector suffered the most severe impact, accounting for **[108,226]** total layoffs globally.
+* **Major Startup Collapses:** Several companies that raised over **$[36,970]** million in funding ultimately laid off 100% of their workforce, highlighting that heavy capital did not guarantee immunity from the downturn.
+* **Geographical Impact:** The **[United States]** experienced the highest volume of job losses, affecting **[1,555]** individual companies.
 
 
 ## 💻 How to Run This Project
