@@ -10,10 +10,10 @@ This project is an end-to-end data analysis of the global tech layoffs dataset. 
 * **Core Skills Applied:** Common Table Expressions (CTEs), Window Functions, Self-Joins, Data Imputation, Time Series Aggregation, Data Type Casting.
 
 ## 📂 Repository Structure
-* `01-dataset_layoffs_Main_file.csv`: The raw dataset (updated to the 2024 version), Link(https://www.kaggle.com/datasets/swaptr/layoffs-2022).
-* `02-dataset_layoffs_after_cleaning.csv`: The fully cleaned and standardized dataset, ready for dashboarding or machine learning tasks.
-* `SQL-01_layoffs_data_cleaning.sql`: SQL script handling data deduplication, standardization, and missing value imputation.
-* `SQL-02_layoffs_eda.sql`: SQL script containing exploratory data analysis, ranging from basic aggregations to complex rolling metrics.
+* `dataset_layoffs_Main_file.csv`: The raw dataset (updated to the 2024 version), Link(https://www.kaggle.com/datasets/swaptr/layoffs-2022).
+* `dataset_layoffs_after_cleaning.csv`: The fully cleaned and standardized dataset, ready for dashboarding or machine learning tasks.
+* `01_layoffs_data_cleaning.sql`: SQL script handling data deduplication, standardization, and missing value imputation.
+* `02_layoffs_eda.sql`: SQL script containing exploratory data analysis, ranging from basic aggregations to complex rolling metrics.
 
 ## ⚙️ Methodology
 ### 1. Data Cleaning
@@ -40,13 +40,13 @@ This project is an end-to-end data analysis of the global tech layoffs dataset. 
 1. **Clone the Repository:** 
    Clone this repository to your local machine using `git clone`.
 2. **Database Setup:** 
-   Open your MySQL environment (e.g., via the SQLTools extension in VS Code) and import the raw dataset `01-dataset_layoffs_Main_file.csv`. Name the initial table `layoffs`.
+   Open your MySQL environment (e.g., via the SQLTools extension in VS Code) and import the raw dataset `dataset_layoffs_Main_file.csv`. Name the initial table `layoffs`.
 3. **Execute Data Cleaning:** 
-   Run the `SQL-01_layoffs_data_cleaning.sql` script sequentially. This script will automatically create staging tables, remove duplicates, standardize text formats, safely cast data types, and output the final clean table (`layoffs_staging_3`).
+   Run the `01_layoffs_data_cleaning.sql` script sequentially. This script will automatically create staging tables, remove duplicates, standardize text formats, safely cast data types, and output the final clean table (`layoffs_staging_3`).
 4. **Access Clean Data:** 
-   You can export the results of the final cleaning step, or directly use the provided `02-dataset_layoffs_after_cleaning.csv` to build dashboards in visualization tools like Power BI or Tableau.
+   You can export the results of the final cleaning step, or directly use the provided `dataset_layoffs_after_cleaning.csv` to build dashboards in visualization tools like Power BI or Tableau.
 5. **Run Exploratory Analysis:** 
-   Execute the `SQL-02_layoffs_eda.sql` script to dive into the data. This script contains advanced SQL queries (CTEs, Window Functions) that generate the insights mentioned above.
+   Execute the `02_layoffs_eda.sql` script to dive into the data. This script contains advanced SQL queries (CTEs, Window Functions) that generate the insights mentioned above.
 
 ## 👨‍💻 Author
 **[Abdulazez Negm]**
