@@ -1,0 +1,35 @@
+==================================================
+FILE: area_prices_monthly.csv
+COLUMNS: ['year_month', 'community', 'zone', 'is_freehold', 'secondary_price_per_sqft_usd', 'secondary_price_per_m2_usd', 'offplan_price_per_sqft_usd', 'rental_price_per_sqft_annual_usd', 'n_listings_secondary', 'n_listings_offplan', 'n_listings_rental', 'cbuae_base_rate_pct', 'avg_mortgage_rate_pct']
+SAMPLE DATA:
+[{'year_month': '2020-01', 'community': 'Palm Jumeirah', 'zone': 'Palm Jumeirah', 'is_freehold': True, 'secondary_price_per_sqft_usd': 662, 'secondary_price_per_m2_usd': 7126, 'offplan_price_per_sqft_usd': 752.0, 'rental_price_per_sqft_annual_usd': 43, 'n_listings_secondary': 26, 'n_listings_offplan': 72, 'n_listings_rental': 111, 'cbuae_base_rate_pct': 1.5, 'avg_mortgage_rate_pct': 3.0}, {'year_month': '2020-02', 'community': 'Palm Jumeirah', 'zone': 'Palm Jumeirah', 'is_freehold': True, 'secondary_price_per_sqft_usd': 666, 'secondary_price_per_m2_usd': 7167, 'offplan_price_per_sqft_usd': 728.0, 'rental_price_per_sqft_annual_usd': 43, 'n_listings_secondary': 64, 'n_listings_offplan': 78, 'n_listings_rental': 45, 'cbuae_base_rate_pct': 1.5, 'avg_mortgage_rate_pct': 3.0}]
+
+
+==================================================
+FILE: metro_stations.csv
+COLUMNS: ['station_name', 'line', 'lat', 'lon', 'year_opened', 'to_burj_khalifa_km']
+SAMPLE DATA:
+[{'station_name': 'UAE Exchange', 'line': 'Red', 'lat': 24.9756, 'lon': 55.07, 'year_opened': 2011, 'to_burj_khalifa_km': 32.11}, {'station_name': 'Energy', 'line': 'Red', 'lat': 24.9844, 'lon': 55.0866, 'year_opened': 2011, 'to_burj_khalifa_km': 30.29}]
+
+
+==================================================
+FILE: off_plan.csv
+COLUMNS: ['id', 'date_listed', 'project_id', 'project_name', 'developer', 'developer_tier', 'community', 'zone', 'lat', 'lon', 'property_category', 'property_type', 'bedrooms', 'area_sqft', 'area_m2', 'view', 'launch_year', 'handover_year', 'total_project_units', 'payment_plan', 'metro_station', 'metro_line', 'metro_distance_min', 'to_burj_khalifa_km', 'price_usd', 'price_per_sqft_usd', 'price_per_m2_usd', 'mortgage_rate_at_listing']
+SAMPLE DATA:
+[{'id': 'O000001', 'date_listed': '2025-02-22', 'project_id': 'OP0015', 'project_name': 'Hartland Greens', 'developer': 'Ellington', 'developer_tier': 'tier2', 'community': 'Dubai Production City', 'zone': 'IMPZ', 'lat': 25.0254, 'lon': 55.25064, 'property_category': 'apartment', 'property_type': '1BR', 'bedrooms': 1, 'area_sqft': 672, 'area_m2': 62.4, 'view': 'pool', 'launch_year': 2024, 'handover_year': 2025, 'total_project_units': 1500, 'payment_plan': '10/90_post_handover', 'metro_station': 'Dubai Internet City', 'metro_line': 'Red', 'metro_distance_min': 136, 'to_burj_khalifa_km': 19.25, 'price_usd': 196600, 'price_per_sqft_usd': 293, 'price_per_m2_usd': 3149, 'mortgage_rate_at_listing': 6.15}, {'id': 'O000002', 'date_listed': '2021-03-19', 'project_id': 'OP0165', 'project_name': 'Aykon City', 'developer': 'Sobha', 'developer_tier': 'tier1', 'community': 'The Meadows', 'zone': 'Emirates Living', 'lat': 25.04572, 'lon': 55.1704, 'property_category': 'villa', 'property_type': '5BR_villa', 'bedrooms': 5, 'area_sqft': 5974, 'area_m2': 555.0, 'view': 'city', 'launch_year': 2021, 'handover_year': 2024, 'total_project_units': 1500, 'payment_plan': '50/50_post_handover', 'metro_station': 'MRT-1', 'metro_line': 'Red', 'metro_distance_min': 51, 'to_burj_khalifa_km': 19.83, 'price_usd': 3712600, 'price_per_sqft_usd': 621, 'price_per_m2_usd': 6689, 'mortgage_rate_at_listing': 1.9}]
+
+
+==================================================
+FILE: rentals.csv
+COLUMNS: ['id', 'date_listed', 'community', 'zone', 'lat', 'lon', 'property_category', 'property_type', 'bedrooms', 'area_sqft', 'area_m2', 'view', 'furnishing', 'chiller_included', 'parking_spaces', 'metro_station', 'metro_line', 'metro_distance_min', 'to_burj_khalifa_km', 'contract_type', 'n_cheques', 'annual_rent_usd', 'rent_per_sqft_usd', 'rent_per_m2_usd']
+SAMPLE DATA:
+[{'id': 'R000001', 'date_listed': '2024-12-20', 'community': 'Town Square', 'zone': 'Nshama', 'lat': 25.02906, 'lon': 55.2561, 'property_category': 'apartment', 'property_type': '1BR', 'bedrooms': 1, 'area_sqft': 748, 'area_m2': 69.5, 'view': 'burj_khalifa', 'furnishing': 'unfurnished', 'chiller_included': False, 'parking_spaces': 1, 'metro_station': 'Centrepoint', 'metro_line': 'Red', 'metro_distance_min': 373, 'to_burj_khalifa_km': 18.79, 'contract_type': 'yearly', 'n_cheques': 6, 'annual_rent_usd': 13700, 'rent_per_sqft_usd': 18, 'rent_per_m2_usd': 196}, {'id': 'R000002', 'date_listed': '2021-07-06', 'community': 'Expo City', 'zone': 'Dubai South', 'lat': 24.96152, 'lon': 55.15759, 'property_category': 'apartment', 'property_type': '1BR', 'bedrooms': 1, 'area_sqft': 1011, 'area_m2': 93.9, 'view': 'marina', 'furnishing': 'fully_furnished', 'chiller_included': False, 'parking_spaces': 2, 'metro_station': 'Expo 2020', 'metro_line': 'Red', 'metro_distance_min': 7, 'to_burj_khalifa_km': 28.73, 'contract_type': 'yearly', 'n_cheques': 6, 'annual_rent_usd': 12700, 'rent_per_sqft_usd': 12, 'rent_per_m2_usd': 135}]
+
+
+==================================================
+FILE: secondary_sales.csv
+COLUMNS: ['id', 'date_listed', 'community', 'zone', 'is_freehold', 'lat', 'lon', 'property_category', 'property_type', 'bedrooms', 'area_sqft', 'area_m2', 'floor', 'total_floors', 'year_built', 'view', 'furnishing', 'condition', 'parking_spaces', 'chiller_included', 'metro_station', 'metro_line', 'metro_distance_min', 'metro_distance_type', 'to_burj_khalifa_km', 'price_usd', 'price_per_sqft_usd', 'price_per_m2_usd', 'mortgage_rate_at_listing']
+SAMPLE DATA:
+[{'id': 'S000001', 'date_listed': '2024-11-23', 'community': 'DIFC', 'zone': 'DIFC', 'is_freehold': True, 'lat': 25.21053, 'lon': 55.29453, 'property_category': 'apartment', 'property_type': '4BR_penthouse', 'bedrooms': 4, 'area_sqft': 3658, 'area_m2': 339.9, 'floor': 11.0, 'total_floors': 20.0, 'year_built': 2021, 'view': 'burj_khalifa', 'furnishing': 'unfurnished', 'condition': 'vacant_on_transfer', 'parking_spaces': 2, 'chiller_included': True, 'metro_station': 'Financial Centre', 'metro_line': 'Red', 'metro_distance_min': 6, 'metro_distance_type': 'walk', 'to_burj_khalifa_km': 2.51, 'price_usd': 4806100, 'price_per_sqft_usd': 1314, 'price_per_m2_usd': 14141, 'mortgage_rate_at_listing': 6.15}, {'id': 'S000002', 'date_listed': '2023-07-05', 'community': 'DIFC', 'zone': 'DIFC', 'is_freehold': True, 'lat': 25.2133, 'lon': 55.28617, 'property_category': 'apartment', 'property_type': '3BR', 'bedrooms': 3, 'area_sqft': 1783, 'area_m2': 165.6, 'floor': 43.0, 'total_floors': 60.0, 'year_built': 2021, 'view': 'golf_course', 'furnishing': 'unfurnished', 'condition': 'tenanted', 'parking_spaces': 1, 'chiller_included': True, 'metro_station': 'Emirates Towers', 'metro_line': 'Red', 'metro_distance_min': 13, 'metro_distance_type': 'walk', 'to_burj_khalifa_km': 2.15, 'price_usd': 2287400, 'price_per_sqft_usd': 1283, 'price_per_m2_usd': 13813, 'mortgage_rate_at_listing': 6.9}]
+
+
