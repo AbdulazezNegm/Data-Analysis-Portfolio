@@ -17,10 +17,10 @@ This repository serves as a centralized showcase of my end-to-end data analysis 
 | # | Project Title | Core Tools | Key Focus & Business Impact | Explore |
 | :---: | :--- | :--- | :--- | :---: |
 | **01** | **Dubai Real Estate Analytics (2020–2026)** *(Flagship)* | `SQL` `Python` `Power BI` `Excel` | End-to-end analysis of **$71.08B** across **62K listings** (5 Kaggle CSVs) with 4 geospatial & valuation dashboards | [View Project](./05-Dubai-Real-Estate-Analytics) |
-| **02** | **IMDb Top 250 Movies Analysis** | `Python` `BeautifulSoup` `Power BI` | Automated web scraping of 250 top-rated films (**195M votes**) and interactive decade-by-decade BI reporting | [View Project](./03-Top%20250%20Movies) |
+| **02** | **IMDb Top 250 Movies Analysis** | `Python` `BeautifulSoup` `Power BI` | Automated web scraping of 250 top-rated films (**195M votes**) and interactive decade-by-decade BI reporting | [View Project](./03-Top-250-Movies) |
 | **03** | **Pizza Sales & Delivery Performance** | `Microsoft Excel` | Multi-page interactive dashboard with custom navigation analyzing **1,004 orders**, delivery bottlenecks, and bilingual reports | [View Project](./02-Pizza-Sales-Analysis) |
-| **04** | **Global Tech Layoffs Analysis (2020–2024)** | `MySQL` `Excel` | Advanced SQL data cleaning (CTEs, Window Functions, Self-Joins) and KPI extraction across global workforce reductions | [View Project](./01-layoffs%20(SQL)) |
-| **05** | **Data Professional Survey Breakdown** | `Power BI` `Power Query` `DAX` | Compensation, tech stack adoption (Python vs. R), and career satisfaction analysis across **630 data professionals** | [View Project](./04-Data%20Professional%20Survey%20Breakdown%20(Power%20BI)) |
+| **04** | **Global Tech Layoffs Analysis (2020–2024)** | `MySQL` `Excel` | Advanced SQL data cleaning (CTEs, Window Functions, Self-Joins) and KPI extraction across global workforce reductions | [View Project](./01-layoffs(SQL)) |
+| **05** | **Data Professional Survey Breakdown** | `Power BI` `Power Query` `DAX` | Compensation, tech stack adoption (Python vs. R), and career satisfaction analysis across **630 data professionals** | [View Project](./04-Data-Professional-Survey-Breakdown-(Power-BI)) |
 
 ---
 
