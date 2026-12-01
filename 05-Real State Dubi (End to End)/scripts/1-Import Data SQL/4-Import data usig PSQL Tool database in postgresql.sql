@@ -1,5 +1,0 @@
-\copy area_prices_monthly FROM 'D:/My_Project/1-Data Analysis/Real State Dubi (End to End)/0-Data Set/area_prices_monthly.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
-\copy metro_stations FROM 'D:/My_Project/1-Data Analysis/Real State Dubi (End to End)/0-Data Set/metro_stations.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
-\copy off_plan FROM 'D:/My_Project/1-Data Analysis/Real State Dubi (End to End)/0-Data Set/off_plan.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
-\copy rentals FROM 'D:/My_Project/1-Data Analysis/Real State Dubi (End to End)/0-Data Set/rentals.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
-\copy secondary_sales FROM 'D:/My_Project/1-Data Analysis/Real State Dubi (End to End)/0-Data Set/secondary_sales.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
